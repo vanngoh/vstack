@@ -1,0 +1,14 @@
+{
+  "name": "vstack",
+  "displayName": "vstack",
+  "version": "0.1.0",
+  "description": "Take a mission or GitHub issue from idea to a verified, minimal PR: think → plan → build → hunt → fix → trim → verify → ship, with measured time per phase.",
+  "author": {
+    "name": "Vann",
+    "url": "https://github.com/vanngoh"
+  },
+  "homepage": "https://github.com/vanngoh/vstack",
+  "repository": "https://github.com/vanngoh/vstack",
+  "license": "MIT",
+  "keywords": ["workflow", "code-review", "testing", "pull-request", "agent-skills", "minimal-code"]
+}

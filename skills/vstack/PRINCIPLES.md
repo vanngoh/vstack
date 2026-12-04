@@ -44,6 +44,7 @@ Everything a person reads (issue comments, PR descriptions, review comments, rep
   - Review comment: one comment per real problem, at most 2 sentences: what breaks, then the fix. No style nits (vs-trim handles style). No summary comment.
 - Bullets are one line each. No headings in anything under 10 lines.
 - Plain words a PM can follow first; technical detail after, or in `<details>`.
+- **Language:** write what people read (issue comments, PR descriptions, reports, replies, and the iteration files `brief.md`, `plan.md`, `findings.md`, `verify.md`) in the language of the mission or issue. Code, identifiers, code comments, branch names and commit messages follow the repo's existing convention (English if none).
 
 ## Iteration state
 An iteration is one mission taken from idea to shipped PR (or to blocked). It has no fixed length; its real duration is measured.

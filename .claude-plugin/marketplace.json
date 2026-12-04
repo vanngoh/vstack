@@ -1,0 +1,15 @@
+{
+  "name": "vstack",
+  "description": "vstack: iteration-style skills for AI coding agents",
+  "owner": {
+    "name": "Vann",
+    "url": "https://github.com/vanngoh"
+  },
+  "plugins": [
+    {
+      "name": "vstack",
+      "source": "./",
+      "description": "Take a mission or GitHub issue from idea to a verified, minimal PR, with measured time per phase."
+    }
+  ]
+}
