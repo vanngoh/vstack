@@ -49,8 +49,13 @@ An iteration ships only when all of these hold. Otherwise it loops back to hunt;
 
 **Claude Code** (as a plugin, Claude Code 2.1.275 or later):
 
+1. Add into the marketplace.
 ```
-/plugin install vstack --marketplace vanngoh/vstack
+claude plugin marketplace add vanngoh/vstack
+```
+2. Load it.
+```
+claude plugin install vstack@vstack
 ```
 
 As a plugin, the commands are namespaced: `/vstack:vstack`, `/vstack:vs-think`, `/vstack:vs-report`, and so on.
